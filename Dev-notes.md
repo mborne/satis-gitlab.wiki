@@ -1,6 +1,6 @@
 # Main classes
 
-## Command
+## Command
 
 * `SatisGitlab\Command\GitlabToConfigCommand` : provides `gitlab-to-config` command ("entry point")
 
